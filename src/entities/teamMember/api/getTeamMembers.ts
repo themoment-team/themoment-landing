@@ -20,7 +20,7 @@ import {
    HTML with the team already in it.
 
    Cached rather than fetched per request: a landing page does not need to
-   see a Notion edit the second it happens, and 33 members is 33 rows that
+   see a Notion edit the second it happens, and 29 members is 29 rows that
    would otherwise be re-fetched for every visitor. An hour is the same
    window readygsm-client uses. */
 const REVALIDATE_SECONDS = 3600;

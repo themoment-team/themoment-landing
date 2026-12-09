@@ -23,19 +23,15 @@ type Row = [name: string, generation: number, role: string, githubId: string];
 const ROWS: Row[] = [
   ["전지환", 4, "Server", "jyeonjyan"],
   ["정시원", 4, "Server", "siwony"],
-  ["이선우", 4, "Frontend", "sunwoo0706"],
   ["서채운", 4, "DevOps", "coodns"],
 
   ["김성길", 5, "Server", "SungGil-5125"],
   ["양시준", 5, "Server", "YangSiJun528"],
   ["김형록", 5, "Frontend", "hyeongrok7874"],
-  ["유시온", 5, "Frontend", "yoosion030"],
 
-  ["최장우", 6, "Server", "jangwooooo"],
   ["하제우", 6, "Server", "hajeu"],
   ["이승제", 6, "Frontend", "frorong"],
   ["전예빈", 6, "Frontend", "yebin0310"],
-  ["김하온", 6, "Design", "haonee"],
 
   ["김겸비", 7, "Server", "kimkyumbi"],
   ["신희성", 7, "Server", "vumrra"],

@@ -16,7 +16,7 @@ import Footer from "@/widgets/footer/ui/Footer";
    Every section holds at least a full screen and centres what it contains,
    so the page reads as one screen at a time rather than as blocks of wildly
    different height — About was 318px against Work's 3200. It is a minimum,
-   not a height: Work is four stills stacked and is meant to run long, and
+   not a height: Work is three stills stacked and is meant to run long, and
    the team grid grows with the roster.
 
    The footer is the one part not in the Figma file — it comes from a

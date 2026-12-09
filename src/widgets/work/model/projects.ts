@@ -1,4 +1,4 @@
-/* The four services, in the order the comp stacks them.
+/* The three services, in the order the comp stacks them.
 
    Lifted out of the section because two things need them now. The section
    draws them; the document's structured data lists them, so that a crawler
@@ -20,12 +20,6 @@ export const WORK: WorkItem[] = [
     name: "HelloGSM",
     note: "광주소프트웨어마이스터고 입학지원시스템",
     href: "https://www.hellogsm.kr",
-  },
-  {
-    src: "/work/every-gsm.png",
-    name: "EveryGSM",
-    note: "광주소프트웨어마이스터고등학교의 모든 프로젝트를 한곳에",
-    href: "https://www.every.datagsm.kr",
   },
   {
     src: "/work/ready-gsm.png",

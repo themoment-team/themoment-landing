@@ -23,7 +23,7 @@ export const SITE_TITLE = "더모먼트(the_moment) — 광주소프트웨어마
    is actually searched by, and the landing page is the only place that says
    the team and the services are the same people. */
 export const SITE_DESCRIPTION =
-  "더모먼트는 광주소프트웨어마이스터고등학교의 전공동아리입니다. HelloGSM · DataGSM · EveryGSM · ReadyGSM 등 학교에 필요한 서비스를 직접 기획하고 개발합니다.";
+  "더모먼트는 광주소프트웨어마이스터고등학교의 전공동아리입니다. HelloGSM · DataGSM · ReadyGSM 등 학교에 필요한 서비스를 직접 기획하고 개발합니다.";
 
 /* What the page calls itself where the name has to be readable rather than
    styled — the heading a crawler and a screen reader get. */

@@ -36,7 +36,7 @@ export default function Opening({ imageSources }: { imageSources: string[] }) {
      solid-black cover is fixed in place. Only those: the field behind the
      hero is not even mounted until this resolves, so anything waited on
      here is time the page spends black. Everything below the fold — the
-     four stills, the thirty-odd portraits — is warmed after the opening
+     three stills, the thirty-odd portraits — is warmed after the opening
      instead, which is soon enough for content nobody has scrolled to. */
   useEffect(() => {
     let cancelled = false;
