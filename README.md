@@ -50,12 +50,12 @@ src/
     hero/              첫 화면 (내비 + 스크롤 큐)
     about/  values/    소개 · 핵심 가치 3
     team/              멤버 — 파트별 가로 스크롤 rail
-    work/              프로젝트 4
+    work/              프로젝트 3
     contact/           문의 폼 (Web3Forms)
     footer/
   entities/teamMember/ 멤버 도메인
     model/types.ts     TeamMember
-    model/roster.ts    하드코딩 33명 (노션 폴백)
+    model/roster.ts    하드코딩 29명 (노션 폴백)
     model/parts.ts     파트별 그룹핑
     api/               노션 읽기 + ISR
     ui/MemberTile.tsx  타일 하나

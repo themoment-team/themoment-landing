@@ -75,10 +75,10 @@ const WEBSITE = {
   publisher: { "@id": ORG_ID },
 };
 
-/* The four services, named and attributed to the entity above.
+/* The three services, named and attributed to the entity above.
 
    This is the one lever the page actually has. Nothing links to this
-   address yet, but HelloGSM, DataGSM and EveryGSM are already known,
+   address yet, but HelloGSM and DataGSM are already known,
    already searched, and already this team's — and hellogsm.kr is where a
    crawler currently finds the team described. Stating the relationship in a
    form a crawler parses is how the landing gets to stand next to those
@@ -129,7 +129,6 @@ export const metadata: Metadata = {
     "전공동아리",
     "HelloGSM",
     "DataGSM",
-    "EveryGSM",
   ],
   /* One page, so one canonical URL. Without it every query string someone
      appends is a separate address as far as a crawler is concerned. Only

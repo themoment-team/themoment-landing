@@ -4,7 +4,7 @@ import RevealGroup from "@/shared/ui/RevealGroup";
 import { BEAT, GROUP, beat } from "@/shared/lib/timing";
 import { WORK, type WorkItem } from "../model/projects";
 
-/* Four stills, stacked edge to edge with no gap between them, exactly as the
+/* Three stills, stacked edge to edge with no gap between them, exactly as the
    comp has it. Each carries its own wordmark burnt into the artwork, so at
    rest nothing is set over them.
 
@@ -12,9 +12,11 @@ import { WORK, type WorkItem } from "../model/projects";
    also the alt text, which is where a reader who cannot see the image finds
    them either way — so the overlay is decoration and marked as such.
 
-   Two by two rather than the comp's full-width stack: four frames at the
-   width of the column ran to nearly four screens, and the set reads as a
-   set when it can be seen as one. */
+   Two to a row rather than the comp's full-width stack: a frame at the
+   width of the column is most of a screen each, and the set reads as a
+   set when it can be seen as one. An odd one out takes the first row to
+   itself, so HelloGSM leads full width and the rest pair up under it,
+   instead of the last frame sitting alone beside a hole. */
 function ArrowRightIcon() {
   return (
     <svg
@@ -93,9 +95,9 @@ export default function WorkSection() {
           입학부터 학생 정보 관리까지 학교 전산 전반을 혁신하고 있습니다
         </Reveal>
 
-        {/* Two by two, and butted straight against each other the way the
-            comp butts its stack — no gap, so the four read as one block
-            rather than as four cards. One column on a phone, where half the
+        {/* Two to a row, and butted straight against each other the way the
+            comp butts its stack — no gap, so the set reads as one block
+            rather than as separate cards. One column on a phone, where half the
             width would leave a 16:9 frame too small to make anything out. */}
         <ul className="mt-block grid w-full grid-cols-1 sm:grid-cols-2">
           {WORK.map((item, i) => (
@@ -103,7 +105,7 @@ export default function WorkSection() {
               as="li"
               key={item.src}
               delay={beat(i, GROUP)}
-              className="group relative w-full"
+              className={`group relative w-full${i === 0 && WORK.length % 2 === 1 ? " sm:col-span-2" : ""}`}
             >
               <ProjectCard item={item} />
             </Reveal>
