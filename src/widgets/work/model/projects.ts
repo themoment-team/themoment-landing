@@ -25,7 +25,7 @@ export const WORK: WorkItem[] = [
     src: "/work/ready-gsm.png",
     name: "ReadyGSM",
     note: "광주소프트웨어마이스터고 학과체험 신청 서비스",
-    href: "https://readygsm-client-chskm2ptd-the-moment.vercel.app",
+    href: "https://www.ready.hellogsm.kr",
   },
   {
     src: "/work/data-gsm.png",
