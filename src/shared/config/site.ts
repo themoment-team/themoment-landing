@@ -14,7 +14,7 @@ export const SITE_NAME = "the_moment";
    Front-loaded with the name someone would search, then the school, because
    a title is weighted from the left and truncated from the right. Both
    spellings are in it: "더모먼트" is the query, "the_moment" is what the
-   site is called and what the team is called on GitHub and Instagram. */
+   site is called and what the team is called on GitHub. */
 export const SITE_TITLE = "더모먼트(the_moment) — 광주소프트웨어마이스터고 전공동아리";
 
 /* Google shows around 150 characters of this. The first sentence answers
@@ -34,10 +34,7 @@ export const SITE_HEADING = "더모먼트 — 광주소프트웨어마이스터�
    GitHub organisation can be told that this page is the same team, which is
    the one piece of authority the landing has available to it while nothing
    links to it yet. */
-export const SITE_SOCIALS = [
-  "https://www.instagram.com/team.the_moment/",
-  "https://github.com/themoment-team",
-];
+export const SITE_SOCIALS = ["https://github.com/themoment-team"];
 
 /* Absolute URLs are not optional for any of the four: Open Graph images,
    canonicals, sitemap entries and structured data all have to name a host.
