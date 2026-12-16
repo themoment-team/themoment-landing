@@ -36,7 +36,7 @@ const ORGANIZATION = {
   /* Every spelling this team is written as, because the query is almost
      never the wordmark. "더모먼트" is what a person types, "팀 더모먼트" is
      how the blog and the bots refer to it, and "the_moment" is the handle
-     on GitHub and Instagram. */
+     on GitHub. */
   alternateName: ["더모먼트", "팀 더모먼트", "THE MOMENT", "the moment"],
   description: SITE_DESCRIPTION,
   url: SITE_ORIGIN,
